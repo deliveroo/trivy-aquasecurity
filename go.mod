@@ -1,4 +1,4 @@
-module github.com/deliveroo/trivy
+module github.com/deliveroo/trivy-aquasecurity
 
 go 1.25.0
 
