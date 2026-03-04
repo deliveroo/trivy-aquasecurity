@@ -10,12 +10,12 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact/local"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/fanal/walker"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/local"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/walker"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 var _ Walker = (*walker.FS)(nil)

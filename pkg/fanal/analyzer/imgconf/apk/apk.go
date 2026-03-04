@@ -16,10 +16,10 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 const (

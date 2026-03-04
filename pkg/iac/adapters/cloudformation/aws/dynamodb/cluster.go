@@ -1,9 +1,9 @@
 package dynamodb
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/dynamodb"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/dynamodb"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getClusters(file parser.FileContext) (clusters []dynamodb.DAXCluster) {

@@ -14,9 +14,9 @@ import (
 	"github.com/fatih/color"
 	"github.com/google/go-containerregistry/pkg/v1/types"
 
-	"github.com/deliveroo/trivy/pkg/fanal/secret"
-	"github.com/deliveroo/trivy/pkg/fanal/utils"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/secret"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/utils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 const (

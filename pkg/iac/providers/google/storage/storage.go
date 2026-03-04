@@ -1,8 +1,8 @@
 package storage
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/iam"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/iam"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Storage struct {

@@ -6,9 +6,9 @@ import (
 	"github.com/google/go-containerregistry/pkg/name"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/db"
-	"github.com/deliveroo/trivy/pkg/javadb"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/db"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/javadb"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 var (

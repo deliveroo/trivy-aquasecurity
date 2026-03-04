@@ -14,7 +14,7 @@ import (
 	"github.com/spdx/tools-golang/tagvalue"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
 )
 
 type SPDX struct {

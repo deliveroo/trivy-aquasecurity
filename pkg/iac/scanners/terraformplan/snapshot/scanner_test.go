@@ -9,10 +9,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	tfscanner "github.com/deliveroo/trivy/pkg/iac/scanners/terraform"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	tfscanner "github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 func Test_ScanFS(t *testing.T) {

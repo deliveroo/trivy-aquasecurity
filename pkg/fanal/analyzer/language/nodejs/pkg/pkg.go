@@ -5,11 +5,11 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/nodejs/packagejson"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/language"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/nodejs/packagejson"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/language"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 func init() {

@@ -11,10 +11,10 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/clock"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/purl"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/purl"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 const (

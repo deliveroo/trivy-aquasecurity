@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/kubernetes/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/kubernetes/parser"
 )
 
 func TestParse(t *testing.T) {

@@ -12,12 +12,12 @@ import (
 	"github.com/opencontainers/go-digest"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/fanal/vm"
-	"github.com/deliveroo/trivy/pkg/fanal/vm/disk"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/vm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/vm/disk"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 // default vmdk block size 64 KB

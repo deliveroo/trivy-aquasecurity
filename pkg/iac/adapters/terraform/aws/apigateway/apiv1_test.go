@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/tftestutil"
-	v1 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v1"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/tftestutil"
+	v1 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v1"
 )
 
 func Test_adaptAPIMethodsV1(t *testing.T) {

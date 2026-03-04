@@ -5,10 +5,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/handler"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/handler"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func init() {

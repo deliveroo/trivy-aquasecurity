@@ -7,9 +7,9 @@ import (
 	"github.com/stretchr/testify/assert"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/report/table"
-	"github.com/deliveroo/trivy/pkg/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/table"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestWriter_Write(t *testing.T) {

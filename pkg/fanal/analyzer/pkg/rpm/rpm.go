@@ -14,11 +14,11 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/digest"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/digest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 func init() {

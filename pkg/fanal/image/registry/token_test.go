@@ -6,7 +6,7 @@ import (
 	"github.com/google/go-containerregistry/pkg/authn"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestGetToken(t *testing.T) {

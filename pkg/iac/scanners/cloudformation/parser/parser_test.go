@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
 )
 
 func parseFile(t *testing.T, source, name string) (FileContexts, error) {

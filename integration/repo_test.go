@@ -12,8 +12,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type repoTestArgs struct {

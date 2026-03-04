@@ -9,11 +9,11 @@ import (
 	k8sArtifacts "github.com/aquasecurity/trivy-kubernetes/pkg/artifacts"
 	"github.com/aquasecurity/trivy-kubernetes/pkg/k8s"
 	"github.com/aquasecurity/trivy-kubernetes/pkg/trivyk8s"
-	"github.com/deliveroo/trivy/pkg/commands/operation"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/policy"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/commands/operation"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // clusterRun runs scan on kubernetes cluster

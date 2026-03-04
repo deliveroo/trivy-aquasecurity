@@ -1,6 +1,6 @@
 package ec2
 
-import iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+import iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 
 type RequestedAMI struct {
 	Metadata iacTypes.Metadata

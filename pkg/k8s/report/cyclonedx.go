@@ -7,8 +7,8 @@ import (
 	cdx "github.com/CycloneDX/cyclonedx-go"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	"github.com/deliveroo/trivy/pkg/sbom/cyclonedx"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/cyclonedx"
 )
 
 // CycloneDXWriter implements types.Writer

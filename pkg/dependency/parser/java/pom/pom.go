@@ -10,10 +10,10 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/utils"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/set"
-	"github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/utils"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 type pom struct {

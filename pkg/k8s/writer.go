@@ -6,9 +6,9 @@ import (
 
 	cdx "github.com/CycloneDX/cyclonedx-go"
 
-	"github.com/deliveroo/trivy/pkg/k8s/report"
-	"github.com/deliveroo/trivy/pkg/report/table"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/k8s/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/table"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // Write writes the results in the give format

@@ -8,8 +8,8 @@ import (
 	"github.com/open-policy-agent/opa/v1/loader"
 	"github.com/open-policy-agent/opa/v1/storage"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 var dataFileExtensions = set.NewCaseInsensitive(".yaml", ".yml", ".json")

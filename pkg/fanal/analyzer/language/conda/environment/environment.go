@@ -10,14 +10,14 @@ import (
 	"github.com/bmatcuk/doublestar/v4"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/conda/environment"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/conda/meta"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/language"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/version/doc"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/conda/environment"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/conda/meta"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/language"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 func init() {

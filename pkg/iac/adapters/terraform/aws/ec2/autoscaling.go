@@ -3,9 +3,9 @@ package ec2
 import (
 	"encoding/base64"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/ec2"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/ec2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func adaptLaunchTemplates(modules terraform.Modules) (templates []ec2.LaunchTemplate) {

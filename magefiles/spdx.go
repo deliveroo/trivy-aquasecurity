@@ -11,9 +11,9 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/downloader"
-	"github.com/deliveroo/trivy/pkg/log"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/downloader"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 const (

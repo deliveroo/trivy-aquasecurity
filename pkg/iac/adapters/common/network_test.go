@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/iac/adapters/common"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/common"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func TestParsePortRange(t *testing.T) {

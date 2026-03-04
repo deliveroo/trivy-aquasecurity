@@ -7,10 +7,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	sbomio "github.com/deliveroo/trivy/pkg/sbom/io"
-	"github.com/deliveroo/trivy/pkg/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	sbomio "github.com/deliveroo/trivy-aquasecurity/pkg/sbom/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 var (

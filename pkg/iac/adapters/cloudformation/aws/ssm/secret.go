@@ -1,8 +1,8 @@
 package ssm
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/ssm"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/ssm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 func getSecrets(ctx parser.FileContext) (secrets []ssm.Secret) {

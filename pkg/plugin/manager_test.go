@@ -17,10 +17,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/clock"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/plugin"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/plugin"
 )
 
 func setupInstalledPlugin(t *testing.T, homeDir string, p plugin.Plugin) {

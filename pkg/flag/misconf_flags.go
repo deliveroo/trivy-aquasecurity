@@ -5,10 +5,10 @@ import (
 
 	"github.com/samber/lo"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/policy"
-	xstrings "github.com/deliveroo/trivy/pkg/x/strings"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
+	xstrings "github.com/deliveroo/trivy-aquasecurity/pkg/x/strings"
 )
 
 // e.g. config yaml:

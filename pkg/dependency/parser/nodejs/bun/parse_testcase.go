@@ -1,7 +1,7 @@
 package bun
 
 import (
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 var (

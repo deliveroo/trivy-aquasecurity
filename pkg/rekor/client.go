@@ -12,8 +12,8 @@ import (
 	"github.com/sigstore/rekor/pkg/generated/models"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/version/app"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/app"
 )
 
 const (

@@ -17,13 +17,13 @@ import (
 	wasi "github.com/tetratelabs/wazero/imports/wasi_snapshot_preview1"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/extension"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/log"
-	tapi "github.com/deliveroo/trivy/pkg/module/api"
-	"github.com/deliveroo/trivy/pkg/module/serialize"
-	"github.com/deliveroo/trivy/pkg/types"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/extension"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	tapi "github.com/deliveroo/trivy-aquasecurity/pkg/module/api"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/serialize"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 var (

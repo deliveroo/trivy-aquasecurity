@@ -7,7 +7,7 @@ import (
 	"github.com/masahiro331/go-vmdk-parser/pkg/virtualization/vmdk"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/vm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/vm"
 )
 
 type VMDK struct{}

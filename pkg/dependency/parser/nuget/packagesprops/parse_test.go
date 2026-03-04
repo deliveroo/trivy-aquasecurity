@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	config "github.com/deliveroo/trivy/pkg/dependency/parser/nuget/packagesprops"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+	config "github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/nuget/packagesprops"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestParse(t *testing.T) {

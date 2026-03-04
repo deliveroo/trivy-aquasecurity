@@ -1,8 +1,8 @@
 package apigateway
 
 import (
-	v1 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v1"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	v1 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v1"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func adaptDomainNamesV1(modules terraform.Modules) []v1.DomainName {

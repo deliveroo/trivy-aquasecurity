@@ -4,14 +4,14 @@ import (
 	"context"
 
 	"github.com/aquasecurity/trivy-db/pkg/db"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/applier"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/scan/langpkg"
-	"github.com/deliveroo/trivy/pkg/scan/local"
-	"github.com/deliveroo/trivy/pkg/scan/ospkg"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/vulnerability"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/applier"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/scan/langpkg"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/scan/local"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/scan/ospkg"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vulnerability"
 )
 
 // ScanKubernetes implements the scanner

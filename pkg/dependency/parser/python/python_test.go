@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/python"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/python"
 )
 
 func Test_NormalizePkgName(t *testing.T) {

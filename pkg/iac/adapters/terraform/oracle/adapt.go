@@ -1,8 +1,8 @@
 package oracle
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/oracle"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/oracle"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) oracle.Oracle {

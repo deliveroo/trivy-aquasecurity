@@ -1,8 +1,8 @@
 package scan
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers"
-	"github.com/deliveroo/trivy/pkg/iac/severity"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/severity"
 )
 
 // TODO: This struct is not currently serialized to JSON,

@@ -8,8 +8,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/python/pyproject"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/python/pyproject"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 func TestParser_Parse(t *testing.T) {

@@ -15,10 +15,10 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/zclconf/go-cty/cty"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 func Test_BasicParsing(t *testing.T) {

@@ -22,9 +22,9 @@ import (
 
 	"github.com/aquasecurity/testdocker/auth"
 	"github.com/aquasecurity/testdocker/registry"
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/purl"
-	"github.com/deliveroo/trivy/pkg/vex"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/purl"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex"
 )
 
 func setUpRegistry(t *testing.T) (*httptest.Server, v1.Hash) {

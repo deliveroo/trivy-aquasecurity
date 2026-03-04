@@ -3,7 +3,7 @@ package dockerfile
 import (
 	"reflect"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego/convert"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego/convert"
 )
 
 // NOTE: we are currently preserving mixed case json here for backward compatibility

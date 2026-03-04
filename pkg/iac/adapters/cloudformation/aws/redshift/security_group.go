@@ -1,8 +1,8 @@
 package redshift
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/redshift"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/redshift"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 func getSecurityGroups(ctx parser.FileContext) (groups []redshift.SecurityGroup) {

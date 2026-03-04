@@ -9,8 +9,8 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 type primitiveManifest struct {

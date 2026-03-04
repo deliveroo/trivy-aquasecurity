@@ -11,14 +11,14 @@ import (
 	"google.golang.org/protobuf/types/known/timestamppb"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/digest"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
-	"github.com/deliveroo/trivy/rpc/cache"
-	"github.com/deliveroo/trivy/rpc/common"
-	"github.com/deliveroo/trivy/rpc/scanner"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/digest"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/cache"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/common"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/scanner"
 )
 
 var LicenseCategoryMap = map[common.LicenseCategory_Enum]ftypes.LicenseCategory{

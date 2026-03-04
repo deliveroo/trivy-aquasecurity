@@ -1,8 +1,8 @@
 package datalake
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/datalake"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/datalake"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
 )
 
 func Adapt(deployment azure.Deployment) datalake.DataLake {

@@ -1,10 +1,10 @@
 package network
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/adapters/common"
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/network"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/common"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/network"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func parsePortRange(input string, meta iacTypes.Metadata) common.PortRange {

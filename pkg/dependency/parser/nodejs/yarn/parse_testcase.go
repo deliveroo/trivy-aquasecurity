@@ -1,6 +1,6 @@
 package yarn
 
-import ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+import ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 
 var (
 	yarnHappy = []ftypes.Package{

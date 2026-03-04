@@ -4,7 +4,7 @@ import (
 	"slices"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 // PkgType represents package type

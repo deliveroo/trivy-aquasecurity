@@ -1,8 +1,8 @@
 package digitalocean
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/digitalocean/compute"
-	"github.com/deliveroo/trivy/pkg/iac/providers/digitalocean/spaces"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/digitalocean/compute"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/digitalocean/spaces"
 )
 
 type DigitalOcean struct {

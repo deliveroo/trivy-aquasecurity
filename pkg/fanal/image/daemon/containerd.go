@@ -27,9 +27,9 @@ import (
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 const (

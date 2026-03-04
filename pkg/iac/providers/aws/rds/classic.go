@@ -1,7 +1,7 @@
 package rds
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Classic struct {

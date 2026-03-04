@@ -1,7 +1,7 @@
 package parser
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/cftypes"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/cftypes"
 )
 
 func ResolveLength(property *Property) (*Property, bool) {

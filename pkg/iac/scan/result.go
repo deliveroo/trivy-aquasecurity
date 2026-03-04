@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/iac/ignore"
-	"github.com/deliveroo/trivy/pkg/iac/severity"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/ignore"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/severity"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Status uint8

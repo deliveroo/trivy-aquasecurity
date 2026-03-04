@@ -11,9 +11,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/parser"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/parser"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 func TestParseProject(t *testing.T) {

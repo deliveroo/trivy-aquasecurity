@@ -1,7 +1,7 @@
 package dynamodb
 
 import (
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type DynamoDB struct {

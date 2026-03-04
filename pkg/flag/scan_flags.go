@@ -7,11 +7,11 @@ import (
 
 	"golang.org/x/xerrors"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
-	xstrings "github.com/deliveroo/trivy/pkg/x/strings"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
+	xstrings "github.com/deliveroo/trivy-aquasecurity/pkg/x/strings"
 )
 
 var (

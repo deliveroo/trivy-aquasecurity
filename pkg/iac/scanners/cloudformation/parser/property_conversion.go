@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/cftypes"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/cftypes"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 func (p *Property) IsConvertableTo(conversionType cftypes.CfType) bool {

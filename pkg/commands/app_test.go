@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/require"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func Test_showVersion(t *testing.T) {

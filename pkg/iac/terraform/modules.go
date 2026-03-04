@@ -3,7 +3,7 @@ package terraform
 import (
 	"errors"
 
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Modules []*Module

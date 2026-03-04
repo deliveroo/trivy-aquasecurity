@@ -4,10 +4,10 @@ import (
 	"testing"
 
 	"github.com/aquasecurity/iamgo"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/cloudformation/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/iam"
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/s3"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/cloudformation/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/iam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/s3"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func TestAdapt(t *testing.T) {

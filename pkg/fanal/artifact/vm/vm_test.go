@@ -13,17 +13,17 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/cachetest"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact/vm"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/fanal/walker"
-	"github.com/deliveroo/trivy/pkg/misconf"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/internal/cachetest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/vm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/walker"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/misconf"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/os/alpine"
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/pkg/apk"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/os/alpine"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/pkg/apk"
 )
 
 const (

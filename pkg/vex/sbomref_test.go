@@ -10,10 +10,10 @@ import (
 	"github.com/samber/lo"
 	"github.com/stretchr/testify/require"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/vex"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex"
 )
 
 const (

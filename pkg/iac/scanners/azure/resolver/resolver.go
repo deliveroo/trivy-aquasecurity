@@ -1,9 +1,9 @@
 package resolver
 
 import (
-	azure2 "github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure/expressions"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	azure2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure/expressions"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Resolver interface {

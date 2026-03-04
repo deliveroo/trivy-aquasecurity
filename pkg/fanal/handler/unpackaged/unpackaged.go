@@ -8,13 +8,13 @@ import (
 
 	"golang.org/x/xerrors"
 
-	sbomatt "github.com/deliveroo/trivy/pkg/attestation/sbom"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/handler"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/sbom"
+	sbomatt "github.com/deliveroo/trivy-aquasecurity/pkg/attestation/sbom"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/handler"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom"
 )
 
 func init() {

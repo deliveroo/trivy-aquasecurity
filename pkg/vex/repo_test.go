@@ -8,9 +8,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/vex"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex"
 )
 
 var bashComponent = core.Component{

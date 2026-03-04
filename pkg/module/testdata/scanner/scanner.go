@@ -4,10 +4,10 @@
 package main
 
 import (
-	"github.com/deliveroo/trivy/pkg/module/api"
-	"github.com/deliveroo/trivy/pkg/module/serialize"
-	"github.com/deliveroo/trivy/pkg/module/wasm"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/api"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/serialize"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/wasm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 const (

@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // TestConfiguration tests the configuration of the CLI flags, environmental variables, and config file.

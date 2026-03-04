@@ -14,11 +14,11 @@ import (
 	"github.com/zclconf/go-cty/cty"
 	"github.com/zclconf/go-cty/cty/convert"
 
-	"github.com/deliveroo/trivy/pkg/iac/ignore"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	tfcontext "github.com/deliveroo/trivy/pkg/iac/terraform/context"
-	"github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/ignore"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	tfcontext "github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform/context"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 const (

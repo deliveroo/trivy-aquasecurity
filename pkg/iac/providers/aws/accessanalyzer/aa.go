@@ -1,6 +1,6 @@
 package accessanalyzer
 
-import "github.com/deliveroo/trivy/pkg/iac/types"
+import "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 
 type AccessAnalyzer struct {
 	Analyzers []Analyzer

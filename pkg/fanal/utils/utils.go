@@ -15,9 +15,9 @@ import (
 	"github.com/bmatcuk/doublestar/v4"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 var PathSeparator = fmt.Sprintf("%c", os.PathSeparator)

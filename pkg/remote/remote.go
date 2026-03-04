@@ -16,10 +16,10 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
 )
 
 type Descriptor = remote.Descriptor

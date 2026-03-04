@@ -1,8 +1,8 @@
 package kinesis
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/kinesis"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/kinesis"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 // Adapt adapts a Kinesis instance

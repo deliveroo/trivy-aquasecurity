@@ -18,10 +18,10 @@ import (
 	mavenversion "github.com/masahiro331/go-mvn-version"
 	"golang.org/x/xerrors"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 var (

@@ -15,7 +15,7 @@ import (
 	"github.com/hashicorp/terraform-exec/tfexec"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/deliveroo/trivy/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
 )
 
 const (

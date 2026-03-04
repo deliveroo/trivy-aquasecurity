@@ -4,10 +4,10 @@ import (
 	"context"
 	"io"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/generic"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/kubernetes/parser"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/generic"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/kubernetes/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func NewScanner(opts ...options.ScannerOption) *generic.GenericScanner[*parser.Manifest] {

@@ -1,8 +1,8 @@
 package helm
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/scanners/helm/parser"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/helm/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
 )
 
 func ScannerWithValuesFile(paths ...string) options.ScannerOption {

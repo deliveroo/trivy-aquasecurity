@@ -10,15 +10,15 @@ import (
 	v1 "github.com/google/go-containerregistry/pkg/v1"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/image"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/iac/detection"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/mapfs"
-	"github.com/deliveroo/trivy/pkg/misconf"
-	"github.com/deliveroo/trivy/pkg/set"
-	"github.com/deliveroo/trivy/pkg/version/doc"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/detection"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/misconf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
 )
 
 var (

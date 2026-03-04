@@ -1,8 +1,8 @@
 package synapse
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/synapse"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/synapse"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) synapse.Synapse {

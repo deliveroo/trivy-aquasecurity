@@ -3,9 +3,9 @@ package datalake
 import (
 	"testing"
 
-	"github.com/deliveroo/trivy/pkg/iac/adapters/arm/adaptertest"
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/datalake"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/arm/adaptertest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/datalake"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func TestAdapt(t *testing.T) {

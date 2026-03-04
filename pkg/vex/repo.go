@@ -11,11 +11,11 @@ import (
 	"github.com/package-url/packageurl-go"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/vex/repo"
-	xsync "github.com/deliveroo/trivy/pkg/x/sync"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex/repo"
+	xsync "github.com/deliveroo/trivy-aquasecurity/pkg/x/sync"
 )
 
 var errNoRepository = errors.New("no available VEX repository found")

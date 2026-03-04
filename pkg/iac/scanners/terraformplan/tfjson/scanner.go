@@ -6,11 +6,11 @@ import (
 	"io"
 	"io/fs"
 
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraform"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraformplan/tfjson/parser"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraformplan/tfjson/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 type Scanner struct {

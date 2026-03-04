@@ -10,15 +10,15 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/scanners"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraform/executor"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraform/parser"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform/executor"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 var _ scanners.FSScanner = (*Scanner)(nil)

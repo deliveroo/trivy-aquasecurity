@@ -10,9 +10,9 @@ import (
 
 	"github.com/zclconf/go-cty/cty"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraform/parser/resolvers"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform/parser/resolvers"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 type ModuleDefinition struct {

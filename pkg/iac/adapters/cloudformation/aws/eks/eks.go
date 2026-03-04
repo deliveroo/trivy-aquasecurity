@@ -1,8 +1,8 @@
 package eks
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/eks"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/eks"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 // Adapt adapts an EKS instance

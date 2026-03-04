@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type metadataProvider interface {

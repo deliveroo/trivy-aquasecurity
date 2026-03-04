@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/fanal/vm/disk"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/vm/disk"
 )
 
 func TestVMDK_NewReader(t *testing.T) {

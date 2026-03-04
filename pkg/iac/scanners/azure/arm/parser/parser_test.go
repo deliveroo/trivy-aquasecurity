@@ -8,9 +8,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure/resolver"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure/resolver"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func createMetadata(targetFS fs.FS, filename string, start, end int, ref string, parent *types.Metadata) types.Metadata {

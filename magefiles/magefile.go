@@ -18,10 +18,10 @@ import (
 	// Trivy packages should not be imported in Mage (see https://github.com/aquasecurity/trivy/pull/4242),
 	// but this package doesn't have so many dependencies, and Mage is still fast.
 	//mage:import gittest
-	gittest "github.com/deliveroo/trivy/internal/gittest/testdata"
+	gittest "github.com/deliveroo/trivy-aquasecurity/internal/gittest/testdata"
 	//mage:import rpm
-	rpm "github.com/deliveroo/trivy/pkg/fanal/analyzer/pkg/rpm/testdata"
-	"github.com/deliveroo/trivy/pkg/log"
+	rpm "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/pkg/rpm/testdata"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 var (

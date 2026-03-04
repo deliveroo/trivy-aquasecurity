@@ -1,11 +1,11 @@
 package github
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/github/branch_protections"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/github/repositories"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/github/secrets"
-	"github.com/deliveroo/trivy/pkg/iac/providers/github"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/github/branch_protections"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/github/repositories"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/github/secrets"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/github"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) github.GitHub {

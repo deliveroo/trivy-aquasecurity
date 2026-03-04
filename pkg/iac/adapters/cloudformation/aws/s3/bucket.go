@@ -9,10 +9,10 @@ import (
 	s3types "github.com/aws/aws-sdk-go-v2/service/s3/types"
 
 	"github.com/aquasecurity/iamgo"
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/iam"
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/s3"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/iam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/s3"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 var aclConvertRegex = regexp.MustCompile(`[A-Z][^A-Z]*`)

@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego/convert"
-	"github.com/deliveroo/trivy/pkg/iac/state"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego/convert"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/state"
 )
 
 type RawSchema struct {

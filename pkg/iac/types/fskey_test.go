@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/mapfs"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 func Test_FSKey(t *testing.T) {

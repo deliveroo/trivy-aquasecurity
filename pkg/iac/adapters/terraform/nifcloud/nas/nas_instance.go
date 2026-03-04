@@ -1,8 +1,8 @@
 package nas
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/nifcloud/nas"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/nifcloud/nas"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func adaptNASInstances(modules terraform.Modules) []nas.NASInstance {

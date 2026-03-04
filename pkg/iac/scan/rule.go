@@ -9,11 +9,11 @@ import (
 	"golang.org/x/text/cases"
 	"golang.org/x/text/language"
 
-	"github.com/deliveroo/trivy/pkg/iac/framework"
-	"github.com/deliveroo/trivy/pkg/iac/providers"
-	"github.com/deliveroo/trivy/pkg/iac/severity"
-	"github.com/deliveroo/trivy/pkg/iac/state"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/framework"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/severity"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/state"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 type CheckFunc func(s *state.State) (results Results)

@@ -10,17 +10,17 @@ import (
 
 	"helm.sh/helm/v3/pkg/chartutil"
 
-	"github.com/deliveroo/trivy/pkg/iac/detection"
-	"github.com/deliveroo/trivy/pkg/iac/ignore"
-	"github.com/deliveroo/trivy/pkg/iac/rego"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/scanners"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/helm/parser"
-	kparser "github.com/deliveroo/trivy/pkg/iac/scanners/kubernetes/parser"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/detection"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/ignore"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/helm/parser"
+	kparser "github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/kubernetes/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
 )
 
 var _ scanners.FSScanner = (*Scanner)(nil)

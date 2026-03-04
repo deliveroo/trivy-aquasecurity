@@ -13,11 +13,11 @@ import (
 	"github.com/open-policy-agent/opa/v1/rego"
 	"github.com/samber/lo"
 
-	"github.com/deliveroo/trivy/pkg/iac/framework"
-	"github.com/deliveroo/trivy/pkg/iac/providers"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/severity"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/framework"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/severity"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 const annotationScopePackage = "package"

@@ -13,11 +13,11 @@ import (
 	"strconv"
 	"strings"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/module/api"
-	"github.com/deliveroo/trivy/pkg/module/serialize"
-	"github.com/deliveroo/trivy/pkg/module/wasm"
-	"github.com/deliveroo/trivy/pkg/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/api"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/serialize"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/wasm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 const (

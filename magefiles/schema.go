@@ -9,7 +9,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego/schemas"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego/schemas"
 )
 
 const (

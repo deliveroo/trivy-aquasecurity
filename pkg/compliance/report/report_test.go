@@ -8,11 +8,11 @@ import (
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	"github.com/deliveroo/trivy/pkg/compliance/report"
-	"github.com/deliveroo/trivy/pkg/compliance/spec"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/spec"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestBuildComplianceReport(t *testing.T) {

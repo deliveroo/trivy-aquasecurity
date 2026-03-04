@@ -5,9 +5,9 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/vars"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/vars"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 type Host struct {

@@ -19,7 +19,7 @@ import (
 	"github.com/sosedoff/gitkit"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
 )
 
 var signature = &object.Signature{

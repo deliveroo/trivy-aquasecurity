@@ -10,10 +10,10 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/language"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/language"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 type mockParser struct {

@@ -9,9 +9,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/iac/detection"
-	"github.com/deliveroo/trivy/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/detection"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
 )
 
 func TestScannerOption_Sort(t *testing.T) {

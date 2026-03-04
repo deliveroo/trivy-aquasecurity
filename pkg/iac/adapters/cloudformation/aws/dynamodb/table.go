@@ -1,9 +1,9 @@
 package dynamodb
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/dynamodb"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/dynamodb"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 func getTables(fctx parser.FileContext) []dynamodb.Table {

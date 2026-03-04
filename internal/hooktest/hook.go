@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/deliveroo/trivy/pkg/extension"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/extension"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type testHook struct{}

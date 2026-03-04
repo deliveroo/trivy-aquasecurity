@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestUniqueLibraries(t *testing.T) {

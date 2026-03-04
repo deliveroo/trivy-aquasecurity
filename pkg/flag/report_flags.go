@@ -9,14 +9,14 @@ import (
 	"golang.org/x/xerrors"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/compliance/spec"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/result"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
-	xstrings "github.com/deliveroo/trivy/pkg/x/strings"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/spec"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/result"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
+	xstrings "github.com/deliveroo/trivy-aquasecurity/pkg/x/strings"
 )
 
 // e.g. config yaml:

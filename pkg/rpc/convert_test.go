@@ -12,10 +12,10 @@ import (
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/rpc/common"
-	"github.com/deliveroo/trivy/rpc/scanner"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/common"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/scanner"
 )
 
 func TestConvertToRpcPkgs(t *testing.T) {

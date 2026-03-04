@@ -7,12 +7,12 @@ import (
 
 	"github.com/google/go-containerregistry/pkg/v1"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/image/name"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/fanal/walker"
-	"github.com/deliveroo/trivy/pkg/misconf"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/name"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/walker"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/misconf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
 )
 
 type Option struct {

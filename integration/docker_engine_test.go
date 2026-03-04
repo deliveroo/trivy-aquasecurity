@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // TestDockerEngine tests scanning images via Docker Engine API.

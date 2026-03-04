@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 // logger implements LeveledLogger

@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 
 	"github.com/aquasecurity/trivy-db/pkg/metadata"
-	"github.com/deliveroo/trivy/pkg/policy"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
 )
 
 func Test_BuildVersionInfo(t *testing.T) {

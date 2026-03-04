@@ -14,10 +14,10 @@ import (
 
 	"github.com/zclconf/go-cty/cty"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraform/parser"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/mapfs"
-	iox "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraform/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
+	iox "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 const (

@@ -3,10 +3,10 @@ package bottlerocket
 import (
 	"context"
 
-	osver "github.com/deliveroo/trivy/pkg/detector/ospkg/version"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
+	osver "github.com/deliveroo/trivy-aquasecurity/pkg/detector/ospkg/version"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // Scanner implements the Bottlerocket scanner

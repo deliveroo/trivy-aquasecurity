@@ -3,7 +3,7 @@ package spec
 import (
 	"slices"
 
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // MapSpecCheckIDToFilteredResults map spec check id to filtered scan results

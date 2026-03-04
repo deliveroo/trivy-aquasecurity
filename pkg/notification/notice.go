@@ -15,10 +15,10 @@ import (
 	"github.com/samber/lo"
 
 	"github.com/aquasecurity/go-version/pkg/semver"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/version/app"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/app"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
 )
 
 type VersionChecker struct {

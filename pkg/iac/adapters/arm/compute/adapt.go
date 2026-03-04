@@ -1,10 +1,10 @@
 package compute
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/compute"
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/network"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/compute"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/network"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Adapt(deployment azure.Deployment) compute.Compute {

@@ -15,10 +15,10 @@ import (
 
 	"github.com/aquasecurity/trivy-java-db/pkg/db"
 	"github.com/aquasecurity/trivy-java-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/java/jar"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/oci"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/java/jar"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/oci"
 )
 
 const (

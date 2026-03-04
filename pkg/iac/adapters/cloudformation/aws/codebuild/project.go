@@ -1,9 +1,9 @@
 package codebuild
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/codebuild"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/codebuild"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getProjects(ctx parser.FileContext) (projects []codebuild.Project) {

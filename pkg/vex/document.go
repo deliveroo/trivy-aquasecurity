@@ -11,10 +11,10 @@ import (
 	"github.com/sirupsen/logrus"
 	"golang.org/x/xerrors"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/sbom"
-	"github.com/deliveroo/trivy/pkg/sbom/cyclonedx"
-	"github.com/deliveroo/trivy/pkg/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/cyclonedx"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func NewDocument(filePath string, report *types.Report) (VEX, error) {

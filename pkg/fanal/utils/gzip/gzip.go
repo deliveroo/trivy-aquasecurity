@@ -8,7 +8,7 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/utils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/utils"
 )
 
 // multiCloser wraps a reader and manages multiple closers for proper cleanup

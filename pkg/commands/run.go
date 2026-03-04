@@ -7,8 +7,8 @@ import (
 
 	bberrors "go.etcd.io/bbolt/errors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/version/doc"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
 )
 
 const (

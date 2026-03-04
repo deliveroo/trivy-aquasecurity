@@ -1,9 +1,9 @@
 package database
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/database"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/database"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func adaptMSSQLServers(modules terraform.Modules) []database.MSSQLServer {

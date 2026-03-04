@@ -7,10 +7,10 @@ import (
 	"github.com/stretchr/testify/require"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/internal/hooktest"
-	"github.com/deliveroo/trivy/pkg/extension"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/hooktest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/extension"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestPostScan(t *testing.T) {

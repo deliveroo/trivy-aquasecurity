@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/detector/library/compare/npm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/detector/library/compare/npm"
 )
 
 func TestNpmComparer_IsVulnerable(t *testing.T) {

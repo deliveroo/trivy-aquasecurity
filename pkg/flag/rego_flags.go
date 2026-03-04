@@ -1,7 +1,7 @@
 package flag
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
 )
 
 // e.g. config yaml:

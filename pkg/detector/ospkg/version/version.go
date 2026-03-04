@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/deliveroo/trivy/pkg/clock"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 // Major returns the major version

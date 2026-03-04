@@ -12,12 +12,12 @@ import (
 	"github.com/aquasecurity/trivy-db/pkg/db"
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	"github.com/deliveroo/trivy/internal/dbtest"
-	"github.com/deliveroo/trivy/pkg/clock"
-	"github.com/deliveroo/trivy/pkg/detector/ospkg/ubuntu"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/dbtest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/detector/ospkg/ubuntu"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 var testEOLDates = map[string]time.Time{

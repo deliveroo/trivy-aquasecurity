@@ -1,9 +1,9 @@
 package apigateway
 
 import (
-	v2 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v2"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	v2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func adaptAPIsV2(cfFile parser.FileContext) (apis []v2.API) {

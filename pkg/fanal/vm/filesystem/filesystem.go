@@ -8,7 +8,7 @@ import (
 	lru "github.com/hashicorp/golang-lru/v2"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/vm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/vm"
 )
 
 const cacheSize = 2048

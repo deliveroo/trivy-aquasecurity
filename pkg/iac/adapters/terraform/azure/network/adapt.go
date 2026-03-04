@@ -3,11 +3,11 @@ package network
 import (
 	"github.com/google/uuid"
 
-	"github.com/deliveroo/trivy/pkg/iac/adapters/common"
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/network"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/common"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/network"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 func parsePortRange(input string, meta iacTypes.Metadata) common.PortRange {

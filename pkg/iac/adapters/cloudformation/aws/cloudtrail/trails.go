@@ -1,8 +1,8 @@
 package cloudtrail
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/cloudtrail"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/cloudtrail"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 func getCloudTrails(ctx parser.FileContext) (trails []cloudtrail.Trail) {

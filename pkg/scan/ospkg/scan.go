@@ -7,9 +7,9 @@ import (
 
 	"golang.org/x/xerrors"
 
-	ospkgDetector "github.com/deliveroo/trivy/pkg/detector/ospkg"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
+	ospkgDetector "github.com/deliveroo/trivy-aquasecurity/pkg/detector/ospkg"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type Scanner interface {

@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	"github.com/aquasecurity/go-version/pkg/semver"
-	"github.com/deliveroo/trivy/pkg/version/app"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/app"
 )
 
 const devVersion = "dev"

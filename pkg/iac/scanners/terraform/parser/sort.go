@@ -3,7 +3,7 @@ package parser
 import (
 	"sort"
 
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func sortBlocksByHierarchy(blocks terraform.Blocks) {

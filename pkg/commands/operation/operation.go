@@ -8,15 +8,15 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/db"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/misconf"
-	"github.com/deliveroo/trivy/pkg/policy"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/vex"
-	"github.com/deliveroo/trivy/pkg/vex/repo"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/db"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/misconf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/vex/repo"
 )
 
 var mu sync.Mutex

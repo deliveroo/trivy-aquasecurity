@@ -1,8 +1,8 @@
 package api
 
 import (
-	"github.com/deliveroo/trivy/pkg/module/serialize"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/serialize"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 const (

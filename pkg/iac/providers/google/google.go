@@ -1,14 +1,14 @@
 package google
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/bigquery"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/compute"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/dns"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/gke"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/iam"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/kms"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/sql"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/storage"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/bigquery"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/compute"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/dns"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/gke"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/iam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/kms"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/sql"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/storage"
 )
 
 type Google struct {

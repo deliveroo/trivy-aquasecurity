@@ -12,9 +12,9 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/iac/ignore"
-	"github.com/deliveroo/trivy/pkg/log"
-	xjson "github.com/deliveroo/trivy/pkg/x/json"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/ignore"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xjson "github.com/deliveroo/trivy-aquasecurity/pkg/x/json"
 )
 
 type Parser struct {

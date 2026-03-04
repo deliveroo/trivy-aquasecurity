@@ -5,7 +5,7 @@ package integration
 import (
 	"testing"
 
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // TestConvert tests the convert command with various output formats.

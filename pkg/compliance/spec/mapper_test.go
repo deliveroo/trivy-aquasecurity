@@ -5,10 +5,10 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/compliance/spec"
-	"github.com/deliveroo/trivy/pkg/fanal/secret"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/spec"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/secret"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestMapSpecCheckIDToFilteredResults(t *testing.T) {

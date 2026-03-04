@@ -10,8 +10,8 @@ import (
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	"github.com/deliveroo/trivy/pkg/report"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestReportWriter_JSON(t *testing.T) {

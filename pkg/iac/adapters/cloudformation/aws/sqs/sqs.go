@@ -1,8 +1,8 @@
 package sqs
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/sqs"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/sqs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 // Adapt adapts an SQS instance

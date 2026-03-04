@@ -9,11 +9,11 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/fsutils"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/orderedmap"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/vars"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/orderedmap"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/vars"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 type NodeValue interface {

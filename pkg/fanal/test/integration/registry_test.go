@@ -17,18 +17,18 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/applier"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	aimage "github.com/deliveroo/trivy/pkg/fanal/artifact/image"
-	"github.com/deliveroo/trivy/pkg/fanal/image"
-	testdocker "github.com/deliveroo/trivy/pkg/fanal/test/integration/docker"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/applier"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	aimage "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image"
+	testdocker "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/test/integration/docker"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
 
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/all"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/all"
 )
 
 const (

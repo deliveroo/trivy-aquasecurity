@@ -18,11 +18,11 @@ import (
 	"github.com/hashicorp/hcl/v2/hclparse"
 	"github.com/zclconf/go-cty/cty"
 
-	"github.com/deliveroo/trivy/pkg/fanal/utils"
-	"github.com/deliveroo/trivy/pkg/iac/ignore"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	tfcontext "github.com/deliveroo/trivy/pkg/iac/terraform/context"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/utils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/ignore"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	tfcontext "github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform/context"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 type sourceFile struct {

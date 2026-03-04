@@ -15,11 +15,11 @@ import (
 	"golang.org/x/xerrors"
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/clock"
-	"github.com/deliveroo/trivy/pkg/licensing"
-	"github.com/deliveroo/trivy/pkg/licensing/expression"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/purl"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/licensing"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/licensing/expression"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/purl"
 )
 
 // IgnoreFinding represents an item to be ignored.

@@ -1,8 +1,8 @@
 package elasticache
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/elasticache"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/elasticache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) elasticache.ElastiCache {

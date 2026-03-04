@@ -1,9 +1,9 @@
 package ec2
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/ec2"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/ec2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getLaunchConfigurations(file parser.FileContext) (launchConfigurations []ec2.LaunchConfiguration) {

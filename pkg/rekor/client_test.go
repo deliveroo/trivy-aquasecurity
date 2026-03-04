@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/rekor"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/rekor"
 )
 
 func TestClient_Search(t *testing.T) {

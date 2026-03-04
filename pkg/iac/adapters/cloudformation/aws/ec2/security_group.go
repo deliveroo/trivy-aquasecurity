@@ -3,10 +3,10 @@ package ec2
 import (
 	"github.com/samber/lo"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/ec2"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/cftypes"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/ec2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/cftypes"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getSecurityGroups(ctx parser.FileContext) []ec2.SecurityGroup {

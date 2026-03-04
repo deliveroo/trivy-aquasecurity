@@ -3,8 +3,8 @@ package vex
 import (
 	openvex "github.com/openvex/go-vex/pkg/vex"
 
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type OpenVEX struct {

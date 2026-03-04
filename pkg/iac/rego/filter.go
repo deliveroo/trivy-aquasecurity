@@ -4,8 +4,8 @@ import (
 	"github.com/open-policy-agent/opa/v1/ast"
 
 	"github.com/aquasecurity/go-version/pkg/semver"
-	"github.com/deliveroo/trivy/pkg/iac/framework"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/framework"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 type RegoModuleFilter func(module *ast.Module, metadata *StaticMetadata) bool

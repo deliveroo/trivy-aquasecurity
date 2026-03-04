@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
 )
 
 func TestUserAgentTransport_RoundTrip(t *testing.T) {

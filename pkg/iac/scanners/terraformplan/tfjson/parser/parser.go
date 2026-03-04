@@ -10,8 +10,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
 )
 
 const TerraformMainFile = "main.tf"

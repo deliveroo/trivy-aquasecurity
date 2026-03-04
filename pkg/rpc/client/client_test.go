@@ -15,11 +15,11 @@ import (
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	"github.com/aquasecurity/trivy-db/pkg/utils"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/types"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
-	"github.com/deliveroo/trivy/rpc/common"
-	rpc "github.com/deliveroo/trivy/rpc/scanner"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
+	"github.com/deliveroo/trivy-aquasecurity/rpc/common"
+	rpc "github.com/deliveroo/trivy-aquasecurity/rpc/scanner"
 )
 
 func TestScanner_Scan(t *testing.T) {

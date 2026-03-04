@@ -11,11 +11,11 @@ import (
 	"strconv"
 	"strings"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/azure/resolver"
-	"github.com/deliveroo/trivy/pkg/iac/types"
-	xjson "github.com/deliveroo/trivy/pkg/x/json"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure/resolver"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	xjson "github.com/deliveroo/trivy-aquasecurity/pkg/x/json"
 )
 
 type MetadataReceiver interface {

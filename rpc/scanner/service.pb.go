@@ -10,7 +10,7 @@ import (
 	reflect "reflect"
 	sync "sync"
 
-	common "github.com/deliveroo/trivy/rpc/common"
+	common "github.com/deliveroo/trivy-aquasecurity/rpc/common"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )

@@ -9,14 +9,14 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/commands/operation"
-	"github.com/deliveroo/trivy/pkg/dependency"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/report"
-	"github.com/deliveroo/trivy/pkg/result"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/commands/operation"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/result"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func Run(ctx context.Context, opts flag.Options) (err error) {

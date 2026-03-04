@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/language/nodejs/license"
-	"github.com/deliveroo/trivy/pkg/mapfs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/language/nodejs/license"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
 )
 
 func Test_ParseLicenses(t *testing.T) {

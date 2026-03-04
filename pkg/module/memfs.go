@@ -8,8 +8,8 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/mapfs"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/mapfs"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 // memFS is a wrapper of mapfs.FS and can change its underlying file system

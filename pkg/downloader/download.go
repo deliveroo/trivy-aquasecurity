@@ -16,8 +16,8 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 var ErrSkipDownload = errors.New("skip download")

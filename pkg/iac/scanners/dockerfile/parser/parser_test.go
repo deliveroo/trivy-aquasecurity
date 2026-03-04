@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/dockerfile"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/dockerfile/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/dockerfile"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/dockerfile/parser"
 )
 
 func Test_Parser(t *testing.T) {

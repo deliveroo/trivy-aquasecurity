@@ -1,7 +1,7 @@
 package cloudstack
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/cloudstack/compute"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/cloudstack/compute"
 )
 
 type CloudStack struct {

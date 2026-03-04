@@ -1,8 +1,8 @@
 package dns
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/nifcloud/dns"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/nifcloud/dns"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func adaptRecords(modules terraform.Modules) []dns.Record {

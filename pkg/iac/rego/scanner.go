@@ -16,13 +16,13 @@ import (
 	"github.com/open-policy-agent/opa/v1/util"
 	"github.com/samber/lo"
 
-	"github.com/deliveroo/trivy/pkg/iac/framework"
-	"github.com/deliveroo/trivy/pkg/iac/providers"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/framework"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 // CompileErrorLimit defines the default compile error limit.

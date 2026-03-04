@@ -10,8 +10,8 @@ import (
 	"github.com/go-ini/ini"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
 )
 
 type AnsibleConfig struct {

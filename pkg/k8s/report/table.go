@@ -9,8 +9,8 @@ import (
 	"golang.org/x/xerrors"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	pkgReport "github.com/deliveroo/trivy/pkg/report/table"
-	"github.com/deliveroo/trivy/pkg/types"
+	pkgReport "github.com/deliveroo/trivy-aquasecurity/pkg/report/table"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type TableWriter struct {

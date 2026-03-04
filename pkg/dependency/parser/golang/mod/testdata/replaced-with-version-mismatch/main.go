@@ -3,7 +3,7 @@ package main
 import (
 	"log"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/golang/mod"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/golang/mod"
 )
 
 func main() {

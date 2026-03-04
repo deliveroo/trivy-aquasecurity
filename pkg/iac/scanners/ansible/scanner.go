@@ -7,14 +7,14 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	adapter "github.com/deliveroo/trivy/pkg/iac/adapters/ansible"
-	"github.com/deliveroo/trivy/pkg/iac/rego"
-	"github.com/deliveroo/trivy/pkg/iac/scan"
-	"github.com/deliveroo/trivy/pkg/iac/scanners"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/parser"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/options"
-	"github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
+	adapter "github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/ansible"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scan"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/options"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 var (

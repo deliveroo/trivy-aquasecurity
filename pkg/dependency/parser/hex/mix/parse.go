@@ -6,11 +6,11 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/utils"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/utils"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 // Parser is a parser for mix.lock

@@ -8,8 +8,8 @@ import (
 
 	"golang.org/x/xerrors"
 
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 // cachedFile represents a file cached in memory or storage according to the file size.

@@ -14,17 +14,17 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/applier"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	aimage "github.com/deliveroo/trivy/pkg/fanal/artifact/image"
-	"github.com/deliveroo/trivy/pkg/fanal/image"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/applier"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	aimage "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/all"
-	_ "github.com/deliveroo/trivy/pkg/fanal/handler/all"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/all"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/handler/all"
 	_ "modernc.org/sqlite"
 )
 

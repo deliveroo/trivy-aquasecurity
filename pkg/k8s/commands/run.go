@@ -9,15 +9,15 @@ import (
 
 	k8sArtifacts "github.com/aquasecurity/trivy-kubernetes/pkg/artifacts"
 	"github.com/aquasecurity/trivy-kubernetes/pkg/k8s"
-	cmd "github.com/deliveroo/trivy/pkg/commands/artifact"
-	"github.com/deliveroo/trivy/pkg/commands/operation"
-	cr "github.com/deliveroo/trivy/pkg/compliance/report"
-	"github.com/deliveroo/trivy/pkg/flag"
-	k8sRep "github.com/deliveroo/trivy/pkg/k8s"
-	"github.com/deliveroo/trivy/pkg/k8s/report"
-	"github.com/deliveroo/trivy/pkg/k8s/scanner"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
+	cmd "github.com/deliveroo/trivy-aquasecurity/pkg/commands/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/commands/operation"
+	cr "github.com/deliveroo/trivy-aquasecurity/pkg/compliance/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	k8sRep "github.com/deliveroo/trivy-aquasecurity/pkg/k8s"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/k8s/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/k8s/scanner"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // Run runs a k8s scan

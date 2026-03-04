@@ -6,11 +6,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/tftestutil"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/iam"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/storage"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/tftestutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/iam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/storage"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Test_Adapt(t *testing.T) {

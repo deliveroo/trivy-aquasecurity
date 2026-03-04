@@ -1,9 +1,9 @@
 package cloudformation
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/adapters/cloudformation/aws"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/state"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/cloudformation/aws"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/state"
 )
 
 // Adapt adapts the Cloudformation instance

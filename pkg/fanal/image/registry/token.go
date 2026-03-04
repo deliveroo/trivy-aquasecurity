@@ -5,12 +5,12 @@ import (
 
 	"github.com/google/go-containerregistry/pkg/authn"
 
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/azure"
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/ecr"
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/google"
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/intf"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/ecr"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/google"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/intf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 var (

@@ -6,8 +6,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	azure2 "github.com/deliveroo/trivy/pkg/iac/scanners/azure"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	azure2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Test_resolveFunc(t *testing.T) {

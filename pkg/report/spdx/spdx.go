@@ -9,8 +9,8 @@ import (
 	"github.com/spdx/tools-golang/tagvalue"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/sbom/spdx"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/spdx"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type Writer struct {

@@ -1,8 +1,8 @@
 package apigateway
 
 import (
-	v1 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v1"
-	v2 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v2"
+	v1 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v1"
+	v2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v2"
 )
 
 type APIGateway struct {

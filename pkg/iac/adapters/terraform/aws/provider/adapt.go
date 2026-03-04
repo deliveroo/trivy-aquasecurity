@@ -1,9 +1,9 @@
 package provider
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 const (

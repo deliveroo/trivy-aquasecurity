@@ -17,8 +17,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/testcontainers/testcontainers-go"
 
-	"github.com/deliveroo/trivy/pkg/report"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 type csArgs struct {

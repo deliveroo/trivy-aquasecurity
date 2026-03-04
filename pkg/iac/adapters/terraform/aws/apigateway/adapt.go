@@ -1,10 +1,10 @@
 package apigateway
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway"
-	v1 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v1"
-	v2 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v2"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway"
+	v1 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v1"
+	v2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) apigateway.APIGateway {

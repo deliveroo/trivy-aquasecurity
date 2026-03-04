@@ -9,8 +9,8 @@ import (
 	"github.com/GoogleCloudPlatform/docker-credential-gcr/v2/store"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/intf"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/intf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 type GoogleRegistryClient struct {

@@ -1,9 +1,9 @@
 package network
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/nifcloud/network"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/nifcloud/network"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func adaptRouters(modules terraform.Modules) []network.Router {

@@ -3,8 +3,8 @@ package iam
 import (
 	"github.com/samber/lo"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/iam"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/iam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) iam.IAM {

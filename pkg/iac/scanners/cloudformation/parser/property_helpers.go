@@ -4,8 +4,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/cftypes"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/cftypes"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func (p *Property) IsNil() bool {

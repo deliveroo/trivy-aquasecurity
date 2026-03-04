@@ -1,8 +1,8 @@
 package cloudfront
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/cloudfront"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/cloudfront"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 func getDistributions(ctx parser.FileContext) (distributions []cloudfront.Distribution) {

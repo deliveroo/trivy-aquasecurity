@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraformplan/tfjson/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraformplan/tfjson/parser"
 )
 
 func TestParser_Parse(t *testing.T) {

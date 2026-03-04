@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/misconf"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/misconf"
 )
 
 func Test_LoadConfigSchemas(t *testing.T) {

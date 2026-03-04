@@ -7,10 +7,10 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xjson "github.com/deliveroo/trivy/pkg/x/json"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xjson "github.com/deliveroo/trivy-aquasecurity/pkg/x/json"
 )
 
 // lockfile format defined at: https://stringbean.github.io/sbt-dependency-lock/file-formats/version-1.html

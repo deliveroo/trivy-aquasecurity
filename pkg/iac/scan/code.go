@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Code struct {

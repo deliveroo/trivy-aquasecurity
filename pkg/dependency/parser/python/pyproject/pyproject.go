@@ -8,8 +8,8 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/python"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/python"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 type PyProject struct {

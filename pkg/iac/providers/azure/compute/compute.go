@@ -1,8 +1,8 @@
 package compute
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure/network"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure/network"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Compute struct {

@@ -26,14 +26,14 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/applier"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	aimage "github.com/deliveroo/trivy/pkg/fanal/artifact/image"
-	"github.com/deliveroo/trivy/pkg/fanal/image"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/applier"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	aimage "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func setupContainerd(t *testing.T, ctx context.Context, namespace string) *client.Client {

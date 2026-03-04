@@ -11,9 +11,9 @@ import (
 	"github.com/xeipuuv/gojsonschema"
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/terraformplan/snapshot"
-	"github.com/deliveroo/trivy/pkg/log"
-	xjson "github.com/deliveroo/trivy/pkg/x/json"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/terraformplan/snapshot"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	xjson "github.com/deliveroo/trivy-aquasecurity/pkg/x/json"
 )
 
 type FileType string

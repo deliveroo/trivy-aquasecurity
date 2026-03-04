@@ -1,6 +1,6 @@
 package sum
 
-import ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+import ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 
 var (
 	// docker run --name gomod --rm -it golang:1.15 bash

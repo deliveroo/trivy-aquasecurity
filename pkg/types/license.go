@@ -1,7 +1,7 @@
 package types
 
 import (
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 type DetectedLicense struct {

@@ -5,11 +5,11 @@ import (
 	"strings"
 	"sync"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
-	"github.com/deliveroo/trivy/pkg/version/doc"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 var (

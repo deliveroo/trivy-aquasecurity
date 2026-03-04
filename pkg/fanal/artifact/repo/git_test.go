@@ -12,15 +12,15 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/gittest"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/fanal/walker"
-	"github.com/deliveroo/trivy/pkg/uuid"
+	"github.com/deliveroo/trivy-aquasecurity/internal/gittest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/walker"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/uuid"
 
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/config/all"
-	_ "github.com/deliveroo/trivy/pkg/fanal/analyzer/secret"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/config/all"
+	_ "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/secret"
 )
 
 func TestNewArtifact(t *testing.T) {

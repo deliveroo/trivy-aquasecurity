@@ -15,14 +15,14 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/downloader"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/remote"
-	"github.com/deliveroo/trivy/pkg/version/doc"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/downloader"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/remote"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 const (

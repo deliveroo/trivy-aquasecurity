@@ -12,15 +12,15 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/internal/cachetest"
-	"github.com/deliveroo/trivy/internal/registrytest"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	image2 "github.com/deliveroo/trivy/pkg/fanal/artifact/image"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/oci"
-	"github.com/deliveroo/trivy/pkg/rekortest"
-	"github.com/deliveroo/trivy/pkg/sbom"
+	"github.com/deliveroo/trivy-aquasecurity/internal/cachetest"
+	"github.com/deliveroo/trivy-aquasecurity/internal/registrytest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	image2 "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/image"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/oci"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/rekortest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom"
 )
 
 func TestMain(m *testing.M) {

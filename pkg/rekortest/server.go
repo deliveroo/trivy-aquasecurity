@@ -13,7 +13,7 @@ import (
 	"github.com/sigstore/rekor/pkg/generated/models"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/attestation"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/attestation"
 )
 
 var (

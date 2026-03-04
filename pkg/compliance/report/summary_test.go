@@ -6,8 +6,8 @@ import (
 	"github.com/samber/lo"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/compliance/report"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestBuildSummary(t *testing.T) {

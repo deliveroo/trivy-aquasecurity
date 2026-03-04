@@ -1,9 +1,9 @@
 package cloudformation
 
 import (
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/config"
-	"github.com/deliveroo/trivy/pkg/iac/detection"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/config"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/detection"
 )
 
 const (

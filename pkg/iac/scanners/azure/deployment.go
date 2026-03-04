@@ -3,7 +3,7 @@ package azure
 import (
 	"os"
 
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Deployment struct {

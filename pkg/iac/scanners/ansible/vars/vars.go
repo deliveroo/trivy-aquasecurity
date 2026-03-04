@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"maps"
 
-	"github.com/deliveroo/trivy/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
 )
 
 // VarPriority represents the priority level of a variable.

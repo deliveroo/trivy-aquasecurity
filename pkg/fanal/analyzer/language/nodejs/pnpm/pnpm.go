@@ -11,15 +11,15 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/nodejs/packagejson"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/nodejs/pnpm"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer/language"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
-	xpath "github.com/deliveroo/trivy/pkg/x/path"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/nodejs/packagejson"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/nodejs/pnpm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/language"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
+	xpath "github.com/deliveroo/trivy-aquasecurity/pkg/x/path"
 )
 
 func init() {

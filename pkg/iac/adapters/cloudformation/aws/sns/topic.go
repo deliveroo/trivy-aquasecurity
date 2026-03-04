@@ -1,9 +1,9 @@
 package sns
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/sns"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/sns"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getTopics(ctx parser.FileContext) (topics []sns.Topic) {

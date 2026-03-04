@@ -3,9 +3,9 @@ package secret
 import (
 	"fmt"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	iacRules "github.com/deliveroo/trivy/pkg/iac/rules"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	iacRules "github.com/deliveroo/trivy-aquasecurity/pkg/iac/rules"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 var (

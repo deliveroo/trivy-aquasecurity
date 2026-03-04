@@ -7,11 +7,11 @@ import (
 	"github.com/twitchtv/twirp"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/rpc"
-	"github.com/deliveroo/trivy/pkg/rpc/client"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
-	rpcCache "github.com/deliveroo/trivy/rpc/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/rpc"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/rpc/client"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
+	rpcCache "github.com/deliveroo/trivy-aquasecurity/rpc/cache"
 )
 
 var _ ArtifactCache = (*RemoteCache)(nil)

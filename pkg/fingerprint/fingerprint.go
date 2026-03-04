@@ -3,8 +3,8 @@ package fingerprint
 import (
 	"fmt"
 
-	"github.com/deliveroo/trivy/pkg/digest"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/digest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // Fill generates and fills fingerprints for all findings in the report

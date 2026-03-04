@@ -22,14 +22,14 @@ import (
 	"golang.org/x/net/html/charset"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/utils"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/utils"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 type options struct {

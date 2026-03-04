@@ -3,9 +3,9 @@ package ssm
 import (
 	"testing"
 
-	"github.com/deliveroo/trivy/pkg/iac/adapters/cloudformation/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/ssm"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/cloudformation/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/ssm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func TestAdapt(t *testing.T) {

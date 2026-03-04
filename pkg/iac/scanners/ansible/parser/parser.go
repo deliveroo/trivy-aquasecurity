@@ -13,13 +13,13 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/fsutils"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/inventory"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/ansible/vars"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/set"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/inventory"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/ansible/vars"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 const (

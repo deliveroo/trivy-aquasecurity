@@ -8,12 +8,12 @@ import (
 	"github.com/stretchr/testify/require"
 
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
-	"github.com/deliveroo/trivy/pkg/compliance/spec"
-	"github.com/deliveroo/trivy/pkg/flag"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/types"
-	xstrings "github.com/deliveroo/trivy/pkg/x/strings"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/spec"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xstrings "github.com/deliveroo/trivy-aquasecurity/pkg/x/strings"
 )
 
 func TestReportFlagGroup_ToOptions(t *testing.T) {

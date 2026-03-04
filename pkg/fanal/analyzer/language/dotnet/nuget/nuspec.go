@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
 )
 
 const nuspecExt = "nuspec"

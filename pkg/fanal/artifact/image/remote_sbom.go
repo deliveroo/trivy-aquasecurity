@@ -13,15 +13,15 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	sbomatt "github.com/deliveroo/trivy/pkg/attestation/sbom"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact"
-	"github.com/deliveroo/trivy/pkg/fanal/artifact/sbom"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/oci"
-	"github.com/deliveroo/trivy/pkg/remote"
-	"github.com/deliveroo/trivy/pkg/types"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
+	sbomatt "github.com/deliveroo/trivy-aquasecurity/pkg/attestation/sbom"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/artifact/sbom"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/oci"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/remote"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
 )
 
 var errNoSBOMFound = xerrors.New("remote SBOM not found")

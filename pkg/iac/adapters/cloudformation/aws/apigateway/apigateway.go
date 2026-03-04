@@ -1,10 +1,10 @@
 package apigateway
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway"
-	v1 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v1"
-	v2 "github.com/deliveroo/trivy/pkg/iac/providers/aws/apigateway/v2"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway"
+	v1 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v1"
+	v2 "github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/apigateway/v2"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 // Adapt adapts an APIGateway instance

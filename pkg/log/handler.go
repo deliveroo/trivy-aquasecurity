@@ -15,7 +15,7 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/clock"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
 )
 
 const (

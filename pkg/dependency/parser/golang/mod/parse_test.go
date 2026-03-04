@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/mod/modfile"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestParse(t *testing.T) {

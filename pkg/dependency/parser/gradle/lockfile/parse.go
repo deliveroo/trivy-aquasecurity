@@ -5,10 +5,10 @@ import (
 	"context"
 	"strings"
 
-	"github.com/deliveroo/trivy/pkg/dependency"
-	"github.com/deliveroo/trivy/pkg/dependency/parser/utils"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	xio "github.com/deliveroo/trivy/pkg/x/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/utils"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xio "github.com/deliveroo/trivy-aquasecurity/pkg/x/io"
 )
 
 type Parser struct{}

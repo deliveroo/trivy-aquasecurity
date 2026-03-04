@@ -7,8 +7,8 @@ import (
 	"github.com/package-url/packageurl-go"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/deliveroo/trivy/pkg/fanal/applier"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/applier"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestApplyLayers(t *testing.T) {

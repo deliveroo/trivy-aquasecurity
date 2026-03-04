@@ -1,9 +1,9 @@
 package flag
 
 import (
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/types"
-	xstrings "github.com/deliveroo/trivy/pkg/x/strings"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xstrings "github.com/deliveroo/trivy-aquasecurity/pkg/x/strings"
 )
 
 var (

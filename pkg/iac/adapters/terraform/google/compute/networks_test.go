@@ -3,11 +3,11 @@ package compute
 import (
 	"testing"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/common"
-	"github.com/deliveroo/trivy/pkg/iac/adapters/terraform/tftestutil"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/compute"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/common"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/terraform/tftestutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/compute"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Test_adaptNetworks(t *testing.T) {

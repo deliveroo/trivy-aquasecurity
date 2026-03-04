@@ -7,12 +7,12 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	sbomio "github.com/deliveroo/trivy/pkg/sbom/io"
-	"github.com/deliveroo/trivy/pkg/set"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/uuid"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	sbomio "github.com/deliveroo/trivy-aquasecurity/pkg/sbom/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/uuid"
 )
 
 const (

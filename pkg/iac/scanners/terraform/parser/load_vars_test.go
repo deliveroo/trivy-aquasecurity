@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/zclconf/go-cty/cty"
 
-	"github.com/deliveroo/trivy/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
 )
 
 func Test_TFVarsFile(t *testing.T) {

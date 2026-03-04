@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/deliveroo/trivy/pkg/version/app"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/app"
 )
 
 var (

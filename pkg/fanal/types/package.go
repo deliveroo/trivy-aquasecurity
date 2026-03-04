@@ -8,7 +8,7 @@ import (
 	"github.com/samber/lo"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/digest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/digest"
 )
 
 type Relationship int

@@ -1,9 +1,9 @@
 package neptune
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/neptune"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	"github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/neptune"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getClusters(ctx parser.FileContext) (clusters []neptune.Cluster) {

@@ -1,9 +1,9 @@
 package sam
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/sam"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/sam"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func getApis(cfFile parser.FileContext) (apis []sam.API) {

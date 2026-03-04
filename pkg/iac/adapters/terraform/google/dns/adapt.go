@@ -1,9 +1,9 @@
 package dns
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/google/dns"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google/dns"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Adapt(modules terraform.Modules) dns.DNS {

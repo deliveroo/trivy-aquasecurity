@@ -8,17 +8,17 @@ import (
 	"github.com/hashicorp/go-multierror"
 	"golang.org/x/xerrors"
 
-	cr "github.com/deliveroo/trivy/pkg/compliance/report"
-	"github.com/deliveroo/trivy/pkg/extension"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/report/cyclonedx"
-	"github.com/deliveroo/trivy/pkg/report/github"
-	"github.com/deliveroo/trivy/pkg/report/predicate"
-	"github.com/deliveroo/trivy/pkg/report/spdx"
-	"github.com/deliveroo/trivy/pkg/report/table"
-	"github.com/deliveroo/trivy/pkg/types"
+	cr "github.com/deliveroo/trivy-aquasecurity/pkg/compliance/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/extension"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/cyclonedx"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/github"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/predicate"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/spdx"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/report/table"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 const (

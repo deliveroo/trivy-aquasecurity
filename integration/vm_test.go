@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/deliveroo/trivy/internal/testutil"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/internal/testutil"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 // TestVM tests scanning VM images (VMDK, disk images).

@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/version/doc"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version/doc"
 )
 
 func TestBaseURL(t *testing.T) {

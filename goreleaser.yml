@@ -8,7 +8,7 @@ builds:
     ldflags:
       - -s -w
       - "-extldflags '-static'"
-      - -X github.com/deliveroo/trivy/pkg/version/app.ver={{.Version}}
+      - -X github.com/deliveroo/trivy-aquasecurity/pkg/version/app.ver={{.Version}}
     env:
       - CGO_ENABLED=0
       - GOEXPERIMENT=jsonv2
@@ -29,7 +29,7 @@ builds:
     ldflags:
       - -s -w
       - "-extldflags '-static'"
-      - -X github.com/deliveroo/trivy/pkg/version/app.ver={{.Version}}
+      - -X github.com/deliveroo/trivy-aquasecurity/pkg/version/app.ver={{.Version}}
     env:
       - CGO_ENABLED=0
       - GOEXPERIMENT=jsonv2
@@ -46,7 +46,7 @@ builds:
     ldflags:
       - -s -w
       - "-extldflags '-static'"
-      - -X github.com/deliveroo/trivy/pkg/version/app.ver={{.Version}}
+      - -X github.com/deliveroo/trivy-aquasecurity/pkg/version/app.ver={{.Version}}
     env:
       - CGO_ENABLED=0
       - GOEXPERIMENT=jsonv2
@@ -63,7 +63,7 @@ builds:
     ldflags:
       - -s -w
       - "-extldflags '-static'"
-      - -X github.com/deliveroo/trivy/pkg/version/app.ver={{.Version}}
+      - -X github.com/deliveroo/trivy-aquasecurity/pkg/version/app.ver={{.Version}}
     env:
       - CGO_ENABLED=0
       - GOEXPERIMENT=jsonv2

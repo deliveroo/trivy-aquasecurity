@@ -3,9 +3,9 @@ package openstack
 import (
 	"github.com/google/uuid"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/openstack"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/openstack"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func adaptNetworking(modules terraform.Modules) openstack.Networking {

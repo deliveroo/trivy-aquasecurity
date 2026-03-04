@@ -9,7 +9,7 @@ import (
 	slsa "github.com/in-toto/in-toto-golang/in_toto/slsa_provenance/common"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/attestation"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/attestation"
 )
 
 func TestStatement_UnmarshalJSON(t *testing.T) {

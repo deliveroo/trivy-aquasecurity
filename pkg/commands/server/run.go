@@ -5,14 +5,14 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/commands/operation"
-	"github.com/deliveroo/trivy/pkg/db"
-	"github.com/deliveroo/trivy/pkg/flag"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/module"
-	rpcServer "github.com/deliveroo/trivy/pkg/rpc/server"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/commands/operation"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/db"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/flag"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module"
+	rpcServer "github.com/deliveroo/trivy-aquasecurity/pkg/rpc/server"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
 )
 
 // Run runs the scan

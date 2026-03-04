@@ -14,9 +14,9 @@ import (
 	"golang.org/x/xerrors"
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/downloader"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/downloader"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
 )
 
 const indexURL = "https://aquasecurity.github.io/trivy-plugin-index/v1/index.yaml"

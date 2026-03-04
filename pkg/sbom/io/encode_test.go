@@ -9,11 +9,11 @@ import (
 	"github.com/stretchr/testify/require"
 
 	dtypes "github.com/aquasecurity/trivy-db/pkg/types"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/sbom/core"
-	sbomio "github.com/deliveroo/trivy/pkg/sbom/io"
-	"github.com/deliveroo/trivy/pkg/types"
-	"github.com/deliveroo/trivy/pkg/uuid"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/sbom/core"
+	sbomio "github.com/deliveroo/trivy-aquasecurity/pkg/sbom/io"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/uuid"
 )
 
 func TestEncoder_Encode(t *testing.T) {

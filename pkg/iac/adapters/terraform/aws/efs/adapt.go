@@ -1,8 +1,8 @@
 package efs
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/efs"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/efs"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) efs.EFS {

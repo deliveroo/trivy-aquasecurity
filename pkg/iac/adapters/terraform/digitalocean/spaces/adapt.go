@@ -3,9 +3,9 @@ package spaces
 import (
 	"github.com/google/uuid"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/digitalocean/spaces"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/digitalocean/spaces"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 func Adapt(modules terraform.Modules) spaces.Spaces {

@@ -3,7 +3,7 @@ package intf
 import (
 	"context"
 
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 type RegistryClient interface {

@@ -14,14 +14,14 @@ import (
 	"github.com/stretchr/testify/require"
 
 	"github.com/aquasecurity/trivy-db/pkg/metadata"
-	"github.com/deliveroo/trivy/internal/dbtest"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/clock"
-	"github.com/deliveroo/trivy/pkg/db"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/policy"
-	"github.com/deliveroo/trivy/pkg/version"
-	rpcCache "github.com/deliveroo/trivy/rpc/cache"
+	"github.com/deliveroo/trivy-aquasecurity/internal/dbtest"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/clock"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/db"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version"
+	rpcCache "github.com/deliveroo/trivy-aquasecurity/rpc/cache"
 )
 
 func Test_dbWorker_update(t *testing.T) {

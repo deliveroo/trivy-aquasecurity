@@ -1,8 +1,8 @@
 package emr
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/emr"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/emr"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) emr.EMR {

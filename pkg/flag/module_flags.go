@@ -3,7 +3,7 @@ package flag
 import (
 	"path/filepath"
 
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
 )
 
 // e.g. config yaml

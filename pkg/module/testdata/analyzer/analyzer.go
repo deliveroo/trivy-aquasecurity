@@ -4,8 +4,8 @@
 package main
 
 import (
-	"github.com/deliveroo/trivy/pkg/module/serialize"
-	"github.com/deliveroo/trivy/pkg/module/wasm"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/serialize"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/module/wasm"
 )
 
 const (

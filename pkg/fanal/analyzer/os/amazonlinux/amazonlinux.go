@@ -10,9 +10,9 @@ import (
 
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/fanal/analyzer"
-	fos "github.com/deliveroo/trivy/pkg/fanal/analyzer/os"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer"
+	fos "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/analyzer/os"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func init() {

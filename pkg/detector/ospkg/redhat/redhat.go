@@ -15,12 +15,12 @@ import (
 	dbTypes "github.com/aquasecurity/trivy-db/pkg/types"
 	redhat "github.com/aquasecurity/trivy-db/pkg/vulnsrc/redhat-oval"
 	"github.com/aquasecurity/trivy-db/pkg/vulnsrc/vulnerability"
-	osver "github.com/deliveroo/trivy/pkg/detector/ospkg/version"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/scan/utils"
-	"github.com/deliveroo/trivy/pkg/types"
-	xslices "github.com/deliveroo/trivy/pkg/x/slices"
+	osver "github.com/deliveroo/trivy-aquasecurity/pkg/detector/ospkg/version"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/scan/utils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
+	xslices "github.com/deliveroo/trivy-aquasecurity/pkg/x/slices"
 )
 
 var (

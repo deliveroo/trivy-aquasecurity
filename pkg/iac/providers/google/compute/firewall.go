@@ -1,8 +1,8 @@
 package compute
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/adapters/common"
-	iacTypes "github.com/deliveroo/trivy/pkg/iac/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/adapters/common"
+	iacTypes "github.com/deliveroo/trivy-aquasecurity/pkg/iac/types"
 )
 
 type Firewall struct {

@@ -6,8 +6,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/fanal/image/registry/azure"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/image/registry/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
 )
 
 func TestRegistry_CheckOptions(t *testing.T) {

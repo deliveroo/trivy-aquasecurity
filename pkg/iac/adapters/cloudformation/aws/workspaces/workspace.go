@@ -1,8 +1,8 @@
 package workspaces
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/workspaces"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/workspaces"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/parser"
 )
 
 func getWorkSpaces(ctx parser.FileContext) (workSpaces []workspaces.WorkSpace) {

@@ -1,8 +1,8 @@
 package network
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/nifcloud/network"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/nifcloud/network"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) network.Network {

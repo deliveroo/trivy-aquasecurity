@@ -3,9 +3,9 @@ package seal
 import (
 	"slices"
 
-	"github.com/deliveroo/trivy/pkg/detector/ospkg/driver"
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/set"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/detector/ospkg/driver"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/set"
 )
 
 var (

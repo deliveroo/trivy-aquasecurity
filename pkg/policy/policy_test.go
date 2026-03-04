@@ -18,9 +18,9 @@ import (
 	"k8s.io/utils/clock"
 	fake "k8s.io/utils/clock/testing"
 
-	ftypes "github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/oci"
-	"github.com/deliveroo/trivy/pkg/policy"
+	ftypes "github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/oci"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/policy"
 )
 
 type fakeLayer struct {

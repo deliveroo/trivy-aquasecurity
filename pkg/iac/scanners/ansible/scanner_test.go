@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/iac/rego"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego"
 )
 
 func TestBasicScan(t *testing.T) {

@@ -1,8 +1,8 @@
 package compute
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/digitalocean/compute"
-	"github.com/deliveroo/trivy/pkg/iac/terraform"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/digitalocean/compute"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/terraform"
 )
 
 func Adapt(modules terraform.Modules) compute.Compute {

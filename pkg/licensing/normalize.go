@@ -7,7 +7,7 @@ import (
 
 	"github.com/samber/lo/it"
 
-	expr "github.com/deliveroo/trivy/pkg/licensing/expression"
+	expr "github.com/deliveroo/trivy-aquasecurity/pkg/licensing/expression"
 )
 
 func licence(name string, hasPlus bool) expr.SimpleExpr {

@@ -14,11 +14,11 @@ import (
 	"golang.org/x/xerrors"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	xhttp "github.com/deliveroo/trivy/pkg/x/http"
-	rpcCache "github.com/deliveroo/trivy/rpc/cache"
-	rpcScanner "github.com/deliveroo/trivy/rpc/scanner"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	xhttp "github.com/deliveroo/trivy-aquasecurity/pkg/x/http"
+	rpcCache "github.com/deliveroo/trivy-aquasecurity/rpc/cache"
+	rpcScanner "github.com/deliveroo/trivy-aquasecurity/rpc/scanner"
 )
 
 type mockCacheServer struct {

@@ -11,7 +11,7 @@ import (
 
 	"golang.org/x/xerrors"
 
-	xsync "github.com/deliveroo/trivy/pkg/x/sync"
+	xsync "github.com/deliveroo/trivy-aquasecurity/pkg/x/sync"
 )
 
 var separator = "/"

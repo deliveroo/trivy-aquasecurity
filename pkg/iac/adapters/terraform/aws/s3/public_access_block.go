@@ -1,7 +1,7 @@
 package s3
 
 import (
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws/s3"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws/s3"
 )
 
 func (a *adapter) adaptPublicAccessBlocks() {

@@ -5,8 +5,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/deliveroo/trivy/pkg/iac/scanners/cloudformation/cftypes"
-	"github.com/deliveroo/trivy/pkg/iac/scanners/kubernetes/parser"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/cloudformation/cftypes"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/scanners/kubernetes/parser"
 )
 
 func setPropertyValueFromYaml(node *yaml.Node, propertyData *Property) error {

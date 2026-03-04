@@ -3,17 +3,17 @@ package state
 import (
 	"reflect"
 
-	"github.com/deliveroo/trivy/pkg/iac/providers/aws"
-	"github.com/deliveroo/trivy/pkg/iac/providers/azure"
-	"github.com/deliveroo/trivy/pkg/iac/providers/cloudstack"
-	"github.com/deliveroo/trivy/pkg/iac/providers/digitalocean"
-	"github.com/deliveroo/trivy/pkg/iac/providers/github"
-	"github.com/deliveroo/trivy/pkg/iac/providers/google"
-	"github.com/deliveroo/trivy/pkg/iac/providers/kubernetes"
-	"github.com/deliveroo/trivy/pkg/iac/providers/nifcloud"
-	"github.com/deliveroo/trivy/pkg/iac/providers/openstack"
-	"github.com/deliveroo/trivy/pkg/iac/providers/oracle"
-	"github.com/deliveroo/trivy/pkg/iac/rego/convert"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/aws"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/azure"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/cloudstack"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/digitalocean"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/github"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/google"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/kubernetes"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/nifcloud"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/openstack"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/providers/oracle"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/iac/rego/convert"
 )
 
 type State struct {

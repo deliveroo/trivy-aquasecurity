@@ -1,6 +1,6 @@
 package licensing
 
-import "github.com/deliveroo/trivy/pkg/licensing/expression"
+import "github.com/deliveroo/trivy-aquasecurity/pkg/licensing/expression"
 
 // Bridge to expose licensing internals to tests in the licensing_test package.
 

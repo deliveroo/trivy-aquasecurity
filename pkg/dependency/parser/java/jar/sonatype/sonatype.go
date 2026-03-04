@@ -11,7 +11,7 @@ import (
 	"github.com/hashicorp/go-retryablehttp"
 	"golang.org/x/xerrors"
 
-	"github.com/deliveroo/trivy/pkg/dependency/parser/java/jar"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/dependency/parser/java/jar"
 )
 
 const (

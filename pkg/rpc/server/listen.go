@@ -16,15 +16,15 @@ import (
 	"golang.org/x/xerrors"
 
 	"github.com/aquasecurity/trivy-db/pkg/metadata"
-	"github.com/deliveroo/trivy/pkg/cache"
-	"github.com/deliveroo/trivy/pkg/db"
-	"github.com/deliveroo/trivy/pkg/fanal/types"
-	"github.com/deliveroo/trivy/pkg/log"
-	"github.com/deliveroo/trivy/pkg/utils/fsutils"
-	"github.com/deliveroo/trivy/pkg/version"
-	xos "github.com/deliveroo/trivy/pkg/x/os"
-	rpcCache "github.com/deliveroo/trivy/rpc/cache"
-	rpcScanner "github.com/deliveroo/trivy/rpc/scanner"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/cache"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/db"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/fanal/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/log"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/utils/fsutils"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/version"
+	xos "github.com/deliveroo/trivy-aquasecurity/pkg/x/os"
+	rpcCache "github.com/deliveroo/trivy-aquasecurity/rpc/cache"
+	rpcScanner "github.com/deliveroo/trivy-aquasecurity/rpc/scanner"
 )
 
 const updateInterval = 1 * time.Hour

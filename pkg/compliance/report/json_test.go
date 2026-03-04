@@ -9,8 +9,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/deliveroo/trivy/pkg/compliance/report"
-	"github.com/deliveroo/trivy/pkg/types"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/compliance/report"
+	"github.com/deliveroo/trivy-aquasecurity/pkg/types"
 )
 
 func TestJSONWriter_Write(t *testing.T) {
